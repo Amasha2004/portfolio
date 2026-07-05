@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}About — Amasha{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <span class="eyebrow">About</span>
+  <h1>About me</h1>
+</div>
+
+<p style="color: var(--text-secondary); max-width: 640px; margin-bottom: 1.5rem;">
+  I'm a third-year undergraduate student based in China, studying a computing-related field.
+  I'm hands-on by nature — I learn best by building, which is why most of what I know about
+  Flask, SQL, and full-stack development comes from shipping real projects rather than just
+  reading about them.
+</p>
+
+<p style="color: var(--text-secondary); max-width: 640px; margin-bottom: 1.5rem;">
+  Recently I've been deep in two projects: EduTrack, a full Student Management System with
+  role-based access and analytics, and ArtisanTrace, a product-authenticity tracker that pairs
+  a Flask backend with a Solidity smart contract. I'm currently exploring graduate study options
+  in Computer Science, AI, and IT.
+</p>
+
+<h3 style="margin-bottom: 1rem;">Skills</h3>
+<div class="marquee-wrapper" style="margin-bottom: 2rem;">
+  <div class="marquee-track">
+    <div class="marquee marquee-left">
+      <div class="marquee-content">
+        <span class="skill-icon-pill"><i class="devicon-python-plain colored"></i> Python</span>
+        <span class="skill-icon-pill"><i class="devicon-flask-original"></i> Flask</span>
+        <span class="skill-icon-pill"><i class="devicon-sqlite-plain colored"></i> SQLite</span>
+        <span class="skill-icon-pill"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+        <span class="skill-icon-pill"><i class="devicon-html5-plain colored"></i> HTML5</span>
+        <span class="skill-icon-pill"><i class="devicon-css3-plain colored"></i> CSS3</span>
+        <span class="skill-icon-pill"><i class="devicon-git-plain colored"></i> Git</span>
+        <span class="skill-icon-pill"><i class="devicon-github-original"></i> GitHub</span>
+        <span class="skill-icon-pill"><i class="devicon-threejs-original"></i> Three.js</span>
+        <span class="skill-icon-pill"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span class="skill-icon-pill"><i class="devicon-python-plain colored"></i> Python</span>
+        <span class="skill-icon-pill"><i class="devicon-flask-original"></i> Flask</span>
+        <span class="skill-icon-pill"><i class="devicon-sqlite-plain colored"></i> SQLite</span>
+        <span class="skill-icon-pill"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+        <span class="skill-icon-pill"><i class="devicon-html5-plain colored"></i> HTML5</span>
+        <span class="skill-icon-pill"><i class="devicon-css3-plain colored"></i> CSS3</span>
+        <span class="skill-icon-pill"><i class="devicon-git-plain colored"></i> Git</span>
+        <span class="skill-icon-pill"><i class="devicon-github-original"></i> GitHub</span>
+        <span class="skill-icon-pill"><i class="devicon-threejs-original"></i> Three.js</span>
+        <span class="skill-icon-pill"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+      </div>
+    </div>
+
+    <div class="marquee marquee-right">
+      <div class="marquee-content">
+        <span class="skill-icon-pill"><i class="devicon-sqlalchemy-original colored"></i> SQLAlchemy</span>
+        <span class="skill-icon-pill"><i class="devicon-solidity-plain colored"></i> Solidity</span>
+        <span class="skill-icon-pill"><i class="devicon-linux-plain"></i> Linux</span>
+        <span class="skill-icon-pill"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+        <span class="skill-icon-pill"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+        <span class="skill-icon-pill"><i class="devicon-figma-plain colored"></i> Figma</span>
+        <span class="skill-icon-pill"><i class="devicon-numpy-plain colored"></i> NumPy</span>
+        <span class="skill-icon-pill"><i class="devicon-pandas-plain colored"></i> Pandas</span>
+        <span class="skill-icon-pill"><i class="devicon-docker-plain colored"></i> Docker</span>
+        <span class="skill-icon-pill"><i class="devicon-python-plain colored"></i> Python</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span class="skill-icon-pill"><i class="devicon-sqlalchemy-original colored"></i> SQLAlchemy</span>
+        <span class="skill-icon-pill"><i class="devicon-solidity-plain colored"></i> Solidity</span>
+        <span class="skill-icon-pill"><i class="devicon-linux-plain"></i> Linux</span>
+        <span class="skill-icon-pill"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+        <span class="skill-icon-pill"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+        <span class="skill-icon-pill"><i class="devicon-figma-plain colored"></i> Figma</span>
+        <span class="skill-icon-pill"><i class="devicon-numpy-plain colored"></i> NumPy</span>
+        <span class="skill-icon-pill"><i class="devicon-pandas-plain colored"></i> Pandas</span>
+        <span class="skill-icon-pill"><i class="devicon-docker-plain colored"></i> Docker</span>
+        <span class="skill-icon-pill"><i class="devicon-python-plain colored"></i> Python</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a href="/static/resume.pdf" class="btn btn-primary" target="_blank">Download résumé</a>
+
+<div class="terminal-section scroll-reveal" style="margin-top: 3rem;">
+  <div class="page-header" style="margin-bottom: 1rem;">
+    <h1>Try the terminal</h1>
+    <p>Type a command below to learn more about me.</p>
+  </div>
+  <div class="terminal-box">
+    <div class="terminal-titlebar">
+      <span class="t-dot t-red"></span>
+      <span class="t-dot t-yellow"></span>
+      <span class="t-dot t-green"></span>
+      <span class="terminal-title">amasha@portfolio ~ $</span>
+    </div>
+    <div class="terminal-body" id="terminal-output">
+      <p class="t-line"><span class="t-prompt">~$</span> <span class="t-cmd">help</span></p>
+      <p class="t-response">Available commands: <span class="t-accent">whoami</span>, <span class="t-accent">skills</span>, <span class="t-accent">projects</span>, <span class="t-accent">education</span>, <span class="t-accent">contact</span>, <span class="t-accent">clear</span></p>
+    </div>
+    <div class="terminal-input-row">
+      <span class="t-prompt">~$</span>
+      <input type="text" id="terminal-input" class="terminal-input" placeholder="type a command..." autocomplete="off" spellcheck="false" />
+    </div>
+  </div>
+</div>
+{% endblock %}

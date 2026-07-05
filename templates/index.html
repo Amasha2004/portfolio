@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block title %}Amasha — Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-text">
+    <div class="hero-badges reveal">
+      <span class="hero-badge badge-green">
+        <span class="badge-dot"></span> Available for work
+      </span>
+      <span class="hero-badge badge-blue">⬡ System ready</span>
+      <span class="hero-badge badge-dim">Portfolio 2025</span>
+    </div>
+    <span class="eyebrow reveal">Full-stack developer</span>
+    <h1 class="reveal reveal-delay-1">Hi, I'm <span id="typewriter"></span></h1>
+    <p class="reveal reveal-delay-2">I build full-stack web applications with Flask and Python — currently a student exploring AI and computer science, and shipping projects like EduTrack and ArtisanTrace along the way.</p>
+    <div class="hero-actions reveal reveal-delay-3">
+      <a href="{{ url_for('projects') }}" class="btn btn-primary">View projects</a>
+      <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get in touch</a>
+    </div>
+  </div> 
+
+  <div class="orbit-ui reveal reveal-delay-3">
+    <div class="orbit-ring">
+      <div class="orbit-dot"></div>
+    </div>
+    <div class="orbit-ring orbit-ring-2">
+      <div class="orbit-dot"></div>
+    </div>
+    <div class="orbit-core">
+      <span>DEV</span>
+    </div>
+  </div>
+
+</section>
+
+<div class="stats-row scroll-reveal" data-gsap="stats">
+  <div class="stat">
+    <span class="stat-value">2+</span>
+    <span class="stat-label">Projects shipped</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">Final</span>
+    <span class="stat-label">Year CS student</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">5+</span>
+    <span class="stat-label">Technologies</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">Open</span>
+    <span class="stat-label">To opportunities</span>
+  </div>
+</div>
+<div class="github-section scroll-reveal" style="margin-bottom: 2.5rem;">
+  <div class="page-header" style="margin-bottom: 1rem;">
+    <h1>GitHub activity</h1>
+    <p>My contribution heatmap for the past year.</p>
+  </div>
+  <div class="heatmap-wrapper">
+    <div id="github-heatmap"></div>
+    <p id="github-total" style="margin-top: 0.75rem; font-size: 0.85rem; color: var(--text-secondary);"></p>
+  </div>
+</div>
+
+<div class="page-header scroll-reveal" data-gsap="heading">
+  <h1>Featured projects</h1>
+  <p>A few things I've built recently.</p>
+</div>
+
+<div class="project-grid">
+  {% for project in projects %}
+  <div class="project-card scroll-reveal" style="--card-delay: {{ loop.index0 * 100 }}ms">
+     <div class="card-shine"></div>
+     {% if project.image %}
+     <div class="card-preview">
+      <img src="{{ url_for('static', filename='images/' + project.image) }}"
+      alt="{{ project.name }} preview"
+      onerror="this.parentElement.style.display='none'">
+  </div>
+  {% endif %} 
+    <div class="project-card-top">
+      <h3>{{ project.name }}</h3>
+    </div>
+    <p class="tagline">{{ project.tagline }}</p>
+    <div class="tech-list">
+      {% for tech in project.tech %}
+      <span class="tech-pill">{{ tech }}</span>
+      {% endfor %}
+    </div>
+    <div class="card-footer">
+      <a href="{{ url_for('project_detail', project_id=project.id) }}">View details →</a>
+      <a href="{{ project.github }}" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="skills-section scroll-reveal" data-gsap="skills" style="margin-top: 1.5rem;">
+  <div class="page-header">
+    <h1>Tech stack</h1>
+    ...
+  </div>
+  <div class="skills-grid">
+    <span class="skill-pill">Python</span>
+    ...
+  </div>
+</div>
+
+<div class="about-teaser scroll-reveal" data-gsap="teaser" style="margin-top: 3rem;">
+  <div class="about-teaser-content">
+    <span class="eyebrow">About me</span>
+    <h2>I learn by building real things.</h2>
+    <p>I'm a third-year CS student based in China. I don't just follow tutorials — I pick a project, figure out what I need to learn to ship it, and build it. That's how EduTrack and ArtisanTrace happened.</p>
+    <a href="{{ url_for('about') }}" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block;">
+      Read more →
+    </a>
+  </div>
+</div>
+
+{% endblock %}

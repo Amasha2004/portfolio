@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}Not found — Amasha{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>404 — Project not found</h1>
+  <p>That project doesn't exist. <a href="{{ url_for('projects') }}" style="color: var(--accent);">Go back to projects</a>.</p>
+</div>
+{% endblock %}

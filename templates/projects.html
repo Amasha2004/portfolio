@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Projects — Amasha{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <span class="eyebrow">All work</span>
+  <h1>Projects</h1>
+  <p>Everything I've built, from full-stack apps to experiments.</p>
+</div>
+
+<div class="projects-scroll-container">
+  <div class="project-grid">
+    {% for project in projects %}
+    <div class="project-card scroll-reveal" style="--card-delay: {{ loop.index0 * 100 }}ms">
+      <div class="card-shine"></div>
+      {% if project.image %}
+      <div class="card-preview">
+        <img src="{{ url_for('static', filename='images/' + project.image) }}"
+        alt="{{ project.name }} preview"
+        onerror="this.parentElement.style.display='none'">
+      </div>
+      {% endif %}
+      <div class="project-card-top">
+        <h3>{{ project.name }}</h3>
+      </div>
+      <p class="tagline">{{ project.tagline }}</p>
+      <div class="tech-list">
+        {% for tech in project.tech %}
+        <span class="tech-pill">{{ tech }}</span>
+        {% endfor %}
+      </div>
+      <div class="card-footer">
+        <a href="{{ url_for('project_detail', project_id=project.id) }}">View details →</a>
+        <a href="{{ project.github }}" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% endblock %}

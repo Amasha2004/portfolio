@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.name }} — Amasha{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <span class="eyebrow">Project</span>
+  <h1>{{ project.name }}</h1>
+  <p>{{ project.tagline }}</p>
+</div>
+
+<div class="detail-meta">
+  {% for tech in project.tech %}
+  <span class="tech-pill">{{ tech }}</span>
+  {% endfor %}
+</div>
+
+<p style="color: var(--text-secondary); max-width: 640px; margin-bottom: 1.5rem;">{{ project.description }}</p>
+
+<h3 style="margin-bottom: 0.5rem;">Highlights</h3>
+<ul class="highlight-list">
+  {% for highlight in project.highlights %}
+  <li>{{ highlight }}</li>
+  {% endfor %}
+</ul>
+
+<div class="hero-actions" style="margin-top: 2rem;">
+  <a href="{{ project.github }}" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
+  {% if project.live_demo %}
+  <a href="{{ project.live_demo }}" target="_blank" rel="noopener" class="btn btn-secondary">Live demo</a>
+  {% endif %}
+  <a href="{{ url_for('projects') }}" class="btn btn-secondary">← Back to projects</a>
+</div>
+{% endblock %}

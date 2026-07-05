@@ -1,0 +1,33 @@
+[
+  {
+    "id": "edutrack",
+    "name": "EduTrack",
+    "tagline": "Full-stack student management system",
+    "description": "A feature-rich Student Management System built with Flask and SQLite, supporting role-based access control, analytics dashboards, photo uploads, automated email notifications, and PDF transcript generation.",
+    "tech": ["Flask", "SQLite", "SQLAlchemy", "Chart.js", "Jinja2"],
+    "github": "https://github.com/Amasha2004/edutrack",
+    "live_demo": "",
+    "image": "edutrack.png",
+    "highlights": [
+      "Role-based access control (admin, teacher, student)",
+      "Analytics charts for grades and attendance",
+      "Automated PDF transcript generation",
+      "Email notification system"
+    ]
+  },
+  {
+    "id": "artisantrace",
+    "name": "ArtisanTrace",
+    "tagline": "Blockchain-backed product authenticity tracker",
+    "description": "A Flask web app for tracing and verifying handmade products using unique codes and QR codes, backed by SQLite/SQLAlchemy and a Solidity smart contract for blockchain verification.",
+    "tech": ["Flask", "SQLAlchemy", "Solidity", "QR Codes", "Web3"],
+    "github": "https://github.com/Amasha2004/artisantrace",
+    "live_demo": "",
+    "image": "artisantrace.png",
+    "highlights": [
+      "QR code generation and scanning for product verification",
+      "Solidity smart contract for blockchain integrity",
+      "Admin dashboard for artisan product management"
+    ]
+  }
+]
