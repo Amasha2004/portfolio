@@ -29,5 +29,35 @@
       "Solidity smart contract for blockchain integrity",
       "Admin dashboard for artisan product management"
     ]
+  },
+  {
+    "id": "portfolio",
+    "name": "Portfolio",
+    "tagline": "Personal portfolio website",
+    "description": "A responsive personal portfolio website built with HTML, CSS, and JavaScript, showcasing projects, skills, and contact information.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/Amasha2004/portfolio",
+    "live_demo": "",
+    "image": "portfolio.png",
+    "highlights": [
+      "Responsive design for all devices",
+      "Showcase of projects and skills",
+      "Contact form for inquiries"
+    ]
+  },
+  {
+    "id":"library-management",
+    "name":"Library Management System",
+    "tagline": "Streamlined library management solution",
+    "description": "A simple yet effective library management system built with Flask and SQLite, allowing users to search, borrow, and return books with ease.",
+    "tech": ["Flask", "SQLite", "SQLAlchemy"],
+    "github": "https://github.com/Amasha2004/library-management-system.git",
+    "live_demo": "",
+    "image": "library-management.png",
+    "highlights": [
+      "User-friendly interface for managing book inventories",
+      "Borrowing and returning functionality",
+      "Search and filtering capabilities"
+    ]
   }
 ]
